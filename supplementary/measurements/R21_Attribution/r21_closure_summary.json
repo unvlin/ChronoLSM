@@ -1,0 +1,85 @@
+{
+  "environment": {
+    "run_id": "r21_closure_20270101T102558Z",
+    "timestamp_utc": "2027-01-01T10:26:31.271894+00:00",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "machine": "arm64",
+    "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+    "frozen_engine_sha256": "dced5b1dab52fd15af5a0c2ab632661195d9bb192b321766176143b8f0ae60df",
+    "runner_sha256": "19a957afafd9b475d99642e153b99e43a6416a9d336512792fb94ac855e1e29a"
+  },
+  "wall_s": 32.39,
+  "part1_strict_locomo_attribution": {
+    "n_queries": 250,
+    "score_precision": "IEEE-754 float64 full repr (unrounded before diff)",
+    "conditions": {
+      "global_mixed": {
+        "order_drift_count": 111,
+        "order_drift_pct": 44.4,
+        "set_change_count": 59,
+        "set_change_pct": 23.6,
+        "top1_flip_count": 7,
+        "top1_flip_pct": 2.8,
+        "oracle_agree_after_count": 2,
+        "oracle_agree_after_pct": 0.8
+      },
+      "same_tenant_future_strict_isolated": {
+        "order_drift_count": 186,
+        "order_drift_pct": 74.4,
+        "set_change_count": 98,
+        "set_change_pct": 39.2,
+        "top1_flip_count": 20,
+        "top1_flip_pct": 8.0,
+        "oracle_agree_after_count": 64,
+        "oracle_agree_after_pct": 25.6
+      },
+      "cross_tenant_future": {
+        "order_drift_count": 154,
+        "order_drift_pct": 61.6,
+        "set_change_count": 90,
+        "set_change_pct": 36.0,
+        "top1_flip_count": 14,
+        "top1_flip_pct": 5.6,
+        "oracle_agree_after_count": 2,
+        "oracle_agree_after_pct": 0.8
+      }
+    },
+    "v2_exact_id_count": 250,
+    "v2_exact_bit_score_count": 250,
+    "v2_max_abs_diff_float64": 0.0,
+    "raw_file": "r21_locomo_strict_attribution_per_query.jsonl.gz"
+  },
+  "part2_c6_nonempty_durable_oracle": {
+    "n_churn": 1000,
+    "n_live": 100,
+    "policies": "mixed 50% purge_all + 50% retain_agg",
+    "disk_sentinel_checks": 20,
+    "disk_sentinel_purge_all": 20,
+    "disk_sentinel_retain_agg": 0,
+    "disk_sentinel_leaks": 0,
+    "total_oracle_queries": 75,
+    "nonempty_oracle_queries": 75,
+    "by_category": {
+      "final_snapshot_explicit": {
+        "total": 10,
+        "nonempty": 10
+      },
+      "historical_near_updates": {
+        "total": 50,
+        "nonempty": 50
+      },
+      "live_current_implicit": {
+        "total": 15,
+        "nonempty": 15
+      }
+    },
+    "oracle_mismatches": 0,
+    "max_abs_diff_float64": 0.0,
+    "score_precision": "IEEE-754 float64 full repr (unrounded before diff)",
+    "raw_file": "r21_c6_live_and_hist_oracle.jsonl.gz"
+  },
+  "part3_c5_per_file_disk_bytes": {
+    "file": "r21_c5_per_file_disk_bytes.json",
+    "total_files_archived": 10371
+  }
+}
